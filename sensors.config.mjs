@@ -53,6 +53,7 @@ export default {
     // voluntaria (VOS). Los tipos son los valores exactos de platform_type en OSMC.
     {
       name: "GTS",
+      failLabel: "GTS (NOAA OSMC)",             // nombre que aparece si el servidor no responde
       server: "https://osmc.noaa.gov/erddap",
       datasetId: "OSMC_30day",
       mode: "latestByPlatform",
